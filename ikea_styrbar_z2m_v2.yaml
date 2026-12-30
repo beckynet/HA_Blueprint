@@ -148,7 +148,7 @@ actions:
       target:
         entity_id: !input target_lights
       data:
-        kelvin: '{% set new_kelvin = average_kelvin + 500 %} {% if new_kelvin > 6535
+        color_temp_kelvin: '{% set new_kelvin = average_kelvin + 500 %} {% if new_kelvin > 6535
           %} 6535 {% else %} {{ new_kelvin }} {% endif %}
 
           '
@@ -177,7 +177,7 @@ actions:
       target:
         entity_id: !input target_lights
       data:
-        kelvin: '{% set new_kelvin = average_kelvin - 500 %} {% if new_kelvin < 2000
+        color_temp_kelvin: '{% set new_kelvin = average_kelvin - 500 %} {% if new_kelvin < 2000
           %} 2000 {% else %} {{ new_kelvin }} {% endif %}
 
           '
